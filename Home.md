@@ -11,6 +11,7 @@
 2. run game examples
 3. contrast or fade LED with freq control of multiplex
 4. output https://github.com/SteveJustin1963/tec-EYE onto 8x8 with contrast
+5. convert each to forth code
 
 
 ## Theory - testable
