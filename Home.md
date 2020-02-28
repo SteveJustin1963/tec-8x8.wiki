@@ -10,8 +10,10 @@
 1. test each code example
 2. run game examples
 3. contrast or fade LED with freq control of multiplex
-4. output https://github.com/SteveJustin1963/tec-EYE onto 8x8 with contrast
-5. convert each to forth code
+4. convert to forth code
+5. output https://github.com/SteveJustin1963/tec-EYE onto 8x8 with contrast
+6. output 2x tec-EYE into 2x 8x8 through stereoscopic https://en.wikipedia.org/wiki/Google_Cardboard 
+7. think about robot vision and depth perception code.
 
 
 ## Theory - testable
