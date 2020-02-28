@@ -7,6 +7,11 @@
 ## Literature Review
 
 ## Observe and Question 
+1. test each code example
+2. run game examples
+3. contrast or fade LED with freq control of multiplex
+4. output https://github.com/SteveJustin1963/tec-EYE onto 8x8 with contrast
+
 
 ## Theory - testable
 
