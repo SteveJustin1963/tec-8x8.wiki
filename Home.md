@@ -40,6 +40,15 @@ https://easyeda.com/editor#id=e735c026b394450987aabdbba4294485
 
 ## References
 
+https://au.rs-online.com/web/c/displays-optoelectronics/displays-industrial-monitors/led-displays/?searchTerm=TA23-11CGKWA
+
+https://www.kingbright.com/attachments/file/psearch/000/00/00/TA23-11CGKWA(Ver.8A).pdf
+
+https://www.ebay.com.au/itm/202687431320?ul_noapp=true
+
+https://www.google.com/search?q=MAX7219&rlz=1C1CHBF_enAU775AU775&oq=MAX7219&aqs=chrome..69i57j69i61l3&sourceid=chrome&ie=UTF-8
+
+
 ## Iterate, new hypotheses or predictions
 
 https://github.com/SteveJustin1963/tec-8x8-mod
