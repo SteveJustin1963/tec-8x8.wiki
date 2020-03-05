@@ -1,10 +1,12 @@
-# tec-8x8-TE-11 Matrix, 64 LED 2D Display
+# tec-8x8 
+64 LED Matrix, 2D Display
 
 ## Abstract
 
 ## Introduction 
 
 ## Literature Review
+TE-11 
 
 ## Observe and Question 
 1. test each code example
