@@ -9,6 +9,10 @@
 ## Observe and Question 
 1. test each code example
 2. run game examples
+2a. Use integrated 8x8 module instead of individual LEDs
+
+https://easyeda.com/editor#id=e735c026b394450987aabdbba4294485
+
 3. contrast or fade LED with freq control of multiplex
 4. convert to forth code
 5. output https://github.com/SteveJustin1963/tec-EYE onto 8x8 with contrast
