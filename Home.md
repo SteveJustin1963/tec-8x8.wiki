@@ -52,6 +52,7 @@ https://www.google.com/search?q=MAX7219&rlz=1C1CHBF_enAU775AU775&oq=MAX7219&aqs=
 
 
 ## Iterate, new hypotheses or predictions
+alt lighting; neon, xenon, incandecent, laser, nixie, plasma, 
 
  
 
