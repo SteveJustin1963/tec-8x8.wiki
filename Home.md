@@ -55,12 +55,13 @@ https://www.google.com/search?q=MAX7219&rlz=1C1CHBF_enAU775AU775&oq=MAX7219&aqs=
 
 try 8x8x8
 
-try alt lighting; neon, xenon, incandecent, laser, nixie, plasma, 
+try alt lighting; neon, xenon, incandescent, laser, nixie, plasma, 
 
 try stereoscopic 8x8 ; https://en.wikipedia.org/wiki/Stereoscopy, new code, game etc
 
 try volumetric display ; https://en.wikipedia.org/wiki/Volumetric_display, new code
 
+try simple CRO
  
 
 
